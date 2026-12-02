@@ -24,3 +24,9 @@ hs_err_pid*
 replay_pid*
 
 target/
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
