@@ -1,52 +1,65 @@
-﻿
+<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
-         https://maven.apache.org/xsd/maven-4.0.0.xsd">
-
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>edu.iu</groupId>
     <artifactId>heart-disease-prediction</artifactId>
     <version>1.0-SNAPSHOT</version>
-
     <name>Heart Disease Prediction</name>
-    <description>Heart Disease Prediction using Weka and Ensemble Learning</description>
+    <description>Heart Disease Prediction using Weka, XGBoost4J, and LightGBM4j (IT160IU Data Mining project)</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>25</maven.compiler.release>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.release>17</maven.compiler.release>
     </properties>
 
     <dependencies>
-        <!-- Weka Machine Learning Library -->
+        <!-- Weka Library (J48, RandomForest, Logistic, NaiveBayes, K-Means, PCA, InfoGain, Vote, CVParameterSelection) -->
         <dependency>
             <groupId>nz.ac.waikato.cms.weka</groupId>
             <artifactId>weka-stable</artifactId>
-            <version>3.8.7</version>
+            <version>3.8.6</version>
+        </dependency>
+
+        <!-- XGBoost4J (native + automatic pure-Java fallback via PureJavaXGBoostClassifier) -->
+        <dependency>
+            <groupId>ml.dmlc</groupId>
+            <artifactId>xgboost4j_2.12</artifactId>
+            <version>2.1.4</version>
+        </dependency>
+
+        <!-- LightGBM JVM Wrapper (Windows/Linux/macOS x86_64 & ARM64 + automatic pure-Java fallback) -->
+        <dependency>
+            <groupId>io.github.metarank</groupId>
+            <artifactId>lightgbm4j</artifactId>
+            <version>4.6.0-2</version>
         </dependency>
     </dependencies>
 
     <build>
         <plugins>
-            <!-- Java Compiler -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
                 <configuration>
-                    <release>25</release>
+                    <release>17</release>
                 </configuration>
             </plugin>
-
-            <!-- Run Java Application -->
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.5.0</version>
+                <configuration>
+                    <mainClass>edu.iu.heartdisease.App</mainClass>
+                    <cleanupDaemonThreads>false</cleanupDaemonThreads>
+                </configuration>
             </plugin>
         </plugins>
     </build>
-
 </project>
-

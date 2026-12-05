@@ -1,0 +1,21 @@
+Attribute,Type,Missing_Train,Check_1,Check_2
+Age,numeric,25,-0.000000,0.998436
+Gender,nominal,13,0.000811,
+Blood Pressure,numeric,15,0.000000,0.999062
+Cholesterol Level,numeric,24,0.000000,0.998499
+Exercise Habits,nominal,19,0.001564,
+Smoking,nominal,25,0.001522,
+Family Heart Disease,nominal,20,0.001248,
+Diabetes,nominal,25,0.001562,
+BMI,numeric,15,0.000000,0.999062
+High Blood Pressure,nominal,20,0.001230,
+Low HDL Cholesterol,nominal,23,0.001433,
+High LDL Cholesterol,nominal,18,0.001106,
+Alcohol Consumption,nominal,22,0.002049,
+Stress Level,nominal,17,0.001405,
+Sleep Hours,numeric,20,-0.000000,0.998749
+Sugar Consumption,nominal,24,0.001977,
+Triglyceride Level,numeric,21,0.000000,0.998686
+Fasting Blood Sugar,numeric,15,0.000000,0.999062
+CRP Level,numeric,24,-0.000000,0.998499
+Homocysteine Level,numeric,17,0.000000,0.998937

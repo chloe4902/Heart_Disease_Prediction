@@ -1,0 +1,21 @@
+Attribute,Type,Effect_Size,Measure
+Age,numeric,-0.023113,Cohens_d
+Gender,nominal,0.016525,Cramers_V
+Blood Pressure,numeric,-0.034727,Cohens_d
+Cholesterol Level,numeric,0.006773,Cohens_d
+Exercise Habits,nominal,0.006713,Cramers_V
+Smoking,nominal,0.002464,Cramers_V
+Family Heart Disease,nominal,0.006820,Cramers_V
+Diabetes,nominal,0.002708,Cramers_V
+BMI,numeric,0.049220,Cohens_d
+High Blood Pressure,nominal,0.002255,Cramers_V
+Low HDL Cholesterol,nominal,0.005513,Cramers_V
+High LDL Cholesterol,nominal,0.007922,Cramers_V
+Alcohol Consumption,nominal,0.018426,Cramers_V
+Stress Level,nominal,0.027826,Cramers_V
+Sleep Hours,numeric,-0.009540,Cohens_d
+Sugar Consumption,nominal,0.011547,Cramers_V
+Triglyceride Level,numeric,0.007307,Cohens_d
+Fasting Blood Sugar,numeric,-0.005621,Cohens_d
+CRP Level,numeric,-0.015056,Cohens_d
+Homocysteine Level,numeric,0.020744,Cohens_d

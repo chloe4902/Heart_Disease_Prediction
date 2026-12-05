@@ -1,0 +1,21 @@
+Attribute,Type,Statistic,Critical_5pct,Flag
+Age,numeric_KS_D,0.025125,0.034000,false
+Gender,nominal_max_gap,0.019625,0.037500,false
+Blood Pressure,numeric_KS_D,0.020750,0.034000,false
+Cholesterol Level,numeric_KS_D,0.034375,0.034000,true
+Exercise Habits,nominal_max_gap,0.008000,0.037500,false
+Smoking,nominal_max_gap,0.004625,0.037500,false
+Family Heart Disease,nominal_max_gap,0.003125,0.037500,false
+Diabetes,nominal_max_gap,0.006500,0.037500,false
+BMI,numeric_KS_D,0.022000,0.034000,false
+High Blood Pressure,nominal_max_gap,0.000250,0.037500,false
+Low HDL Cholesterol,nominal_max_gap,0.011875,0.037500,false
+High LDL Cholesterol,nominal_max_gap,0.004625,0.037500,false
+Alcohol Consumption,nominal_max_gap,0.019500,0.037500,false
+Stress Level,nominal_max_gap,0.006250,0.037500,false
+Sleep Hours,numeric_KS_D,0.014750,0.034000,false
+Sugar Consumption,nominal_max_gap,0.012500,0.037500,false
+Triglyceride Level,numeric_KS_D,0.013375,0.034000,false
+Fasting Blood Sugar,numeric_KS_D,0.018375,0.034000,false
+CRP Level,numeric_KS_D,0.027625,0.034000,false
+Homocysteine Level,numeric_KS_D,0.025500,0.034000,false
