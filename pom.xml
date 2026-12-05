@@ -1,5 +1,4 @@
-﻿
-<project xmlns="http://maven.apache.org/POM/4.0.0"
+﻿<project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -11,42 +10,62 @@
     <version>1.0-SNAPSHOT</version>
 
     <name>Heart Disease Prediction</name>
-    <description>Heart Disease Prediction using Weka and Ensemble Learning</description>
+    <description>Heart Disease Prediction using Weka, XGBoost, and LightGBM (JDK 17 cross-platform)</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>25</maven.compiler.release>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.release>17</maven.compiler.release>
     </properties>
 
     <dependencies>
-        <!-- Weka Machine Learning Library -->
+        <!-- Weka Machine Learning Library (100% pure Java: J48, RandomForest, Logistic, NaiveBayes) -->
         <dependency>
             <groupId>nz.ac.waikato.cms.weka</groupId>
             <artifactId>weka-stable</artifactId>
             <version>3.8.7</version>
         </dependency>
+
+        <!-- LightGBM JVM Wrapper (Windows/Linux/macOS x86_64 & ARM64 + automatic pure-Java fallback) -->
+        <dependency>
+            <groupId>io.github.metarank</groupId>
+            <artifactId>lightgbm4j</artifactId>
+            <version>4.6.0-2</version>
+        </dependency>
+
+        <!-- XGBoost4J (native + automatic pure-Java fallback if native binary is unavailable) -->
+        <dependency>
+            <groupId>ml.dmlc</groupId>
+            <artifactId>xgboost4j_2.12</artifactId>
+            <version>2.1.4</version>
+        </dependency>
     </dependencies>
 
     <build>
         <plugins>
-            <!-- Java Compiler -->
+            <!-- Java Compiler locked to JDK 17 LTS for cross-OS compatibility -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
                 <configuration>
-                    <release>25</release>
+                    <release>17</release>
                 </configuration>
             </plugin>
 
-            <!-- Run Java Application -->
+            <!-- Cross-platform Java runner (Windows, macOS, Linux) -->
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.5.0</version>
+                <configuration>
+                    <mainClass>edu.iu.heartdisease.App</mainClass>
+                    <cleanupDaemonThreads>false</cleanupDaemonThreads>
+                </configuration>
             </plugin>
         </plugins>
     </build>
 
 </project>
-
