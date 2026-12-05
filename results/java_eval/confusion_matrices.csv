@@ -1,0 +1,11 @@
+Model,Stage,CV_TN,CV_FP,CV_FN,CV_TP,Holdout_TN,Holdout_FP,Holdout_FN,Holdout_TP
+"Decision Tree (J48)","Step2_Weka_Baseline",7467,533,1857,143,1600,0,400,0
+"Random Forest","Step2_Weka_Baseline",8000,0,2000,0,1600,0,400,0
+"XGBoost","Step2_External_Baseline",8000,0,2000,0,1600,0,400,0
+"Decision Tree (Cost-Sensitive + Tuned)","Step3_Imbalance_Tuning",4627,3373,1155,845,950,650,244,156
+"Random Forest (Cost-Sensitive + Tuned)","Step3_Imbalance_Tuning",4090,3910,1053,947,824,776,202,198
+"ClassBalancer + Random Forest","Step3_Imbalance_Tuning",6054,1946,1508,492,1219,381,301,99
+"K-Means (k=4) + Cost-Sensitive RF","Step3_Clustering_FS",4107,3893,1001,999,822,778,199,201
+"InfoGain Top-10 FS + Cost-Sens RF","Step3_Clustering_FS",4526,3474,1125,875,908,692,213,187
+"Voting Ensemble RF+J48 (Cost-Sensitive)","Step3_Ensemble",4136,3864,1052,948,819,781,207,193
+"XGBoost (scale_pos_weight=4.0)","Step3_External_Improved",5291,2709,1346,654,1081,519,287,113
