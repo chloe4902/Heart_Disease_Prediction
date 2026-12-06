@@ -1,3 +1,0 @@
-Model,Accuracy_mean,Precision_mean,Recall_mean,F1_mean,ROC_AUC_mean,Runtime_seconds
-Baseline Random Forest,0.8,0.0,0.0,0.0,0.49974187500000006,22.32746189995669
-SMOTENC + Random Forest,0.6931,0.1974518360444068,0.174,0.1848996457994678,0.5004078125,46.891075200052

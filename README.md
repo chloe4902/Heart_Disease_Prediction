@@ -1,4 +1,4 @@
-# Heart Disease Prediction (IT160IU Data Mining)
+# Heart Disease Prediction (Data Mining)
 
 Cross-platform **JDK 17** Java Data Mining pipeline built with **Weka 3.8.6**, **XGBoost4J 2.1.4**, and **LightGBM4j 4.6** (both with automatic pure-Java GBDT fallback) on the Kaggle *Heart Disease* dataset (10,000 rows, 20 predictors, target `Heart Disease Status`).
 
@@ -22,8 +22,34 @@ bash run.sh
 # Run with custom CSV path (relative or absolute), custom seeds, or model filter:
 mvn compile exec:java -Dexec.args="data/raw/heart_disease.csv 42,7,123"
 mvn compile exec:java -Dexec.args="data/raw/heart_disease.csv 42,7,123 xgboost,lightgbm,k-means,pca"
+
+# Optional Python cross-checks and report SVG chart generation:
+python3 scripts/verify_preprocessing.py
+python3 docs/report/generate_charts.py
 ```
 Windows PowerShell note: wrap `-Dexec.args` in quotes: `mvn compile exec:java "-Dexec.args=data/raw/heart_disease.csv 42,7,123"`.
+
+## Repository Structure
+```text
+Heart_Disease_Prediction/
+├── pom.xml, run.sh, run.bat          # JDK 17 Maven config & cross-OS launchers
+├── src/main/java/edu/iu/heartdisease/
+│   ├── App.java                      # Main pipeline orchestrator (Steps 1–4, multi-seed)
+│   ├── preprocessing/                # DataPreparation.java, DataAnalysis.java
+│   ├── models/                       # ModelFactory, XGBoost/LightGBM Weka wrappers, fallbacks
+│   ├── evaluation/                   # CrossValidationRunner.java (CV, Holdout, binary export)
+│   └── util/                         # Csv.java
+├── data/
+│   ├── raw/heart_disease.csv         # Raw Kaggle dataset (10,000 × 21)
+│   └── processed/seed_{42,7,123}/    # Generated ARFF files (raw & train-imputed clean)
+├── results/
+│   ├── java/                         # Per-seed audit/result CSVs + summary_across_seeds.csv
+│   └── audit/                        # Label permutation test outputs (p = 0.290)
+├── scripts/                          # Independent Python verification & permutation test
+└── docs/
+    ├── report/                       # generate_charts.py + figures/*.svg (vector charts)
+    └── slides/                       # Presentation slides
+```
 
 ## Pipeline Architecture (Zero Data Leakage)
 | Step | Class | What happens |

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" width="880" height="490" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="880" height="490" fill="#ffffff" rx="4"/>
+  <text x="440.0" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Accuracy Paradox &amp; Positive-Class Recall / F1 Trade-Off (3-Seed CV Mean)</text>
+  <rect x="248" y="38" width="12" height="10" fill="#2563eb" rx="2"/>  <text x="265" y="46.5" font-size="9.8" fill="#0f172a">CV Accuracy</text>  <rect x="373" y="38" width="12" height="10" fill="#0d9488" rx="2"/>  <text x="390" y="46.5" font-size="9.8" fill="#0f172a">CV Recall (Yes)</text>  <rect x="513" y="38" width="12" height="10" fill="#d97706" rx="2"/>  <text x="530" y="46.5" font-size="9.8" fill="#0f172a">CV F1 (Yes)</text>  <line x1="633" y1="43" x2="656" y2="43" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>  <text x="662" y="46.5" font-size="9.5" fill="#dc2626">Always Yes F1 (0.333)</text>
+  <rect x="248" y="62" width="596" height="374" fill="#f8fafc" stroke="#cbd5e1"/>
+  <line x1="248.0" y1="62" x2="248.0" y2="436" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="248.0" y="452" text-anchor="middle" font-size="9.2" fill="#475569">0.0</text>
+  <line x1="367.2" y1="62" x2="367.2" y2="436" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="367.2" y="452" text-anchor="middle" font-size="9.2" fill="#475569">0.2</text>
+  <line x1="486.4" y1="62" x2="486.4" y2="436" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="486.4" y="452" text-anchor="middle" font-size="9.2" fill="#475569">0.4</text>
+  <line x1="605.6" y1="62" x2="605.6" y2="436" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="605.6" y="452" text-anchor="middle" font-size="9.2" fill="#475569">0.6</text>
+  <line x1="724.8" y1="62" x2="724.8" y2="436" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="724.8" y="452" text-anchor="middle" font-size="9.2" fill="#475569">0.8</text>
+  <line x1="844.0" y1="62" x2="844.0" y2="436" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="844.0" y="452" text-anchor="middle" font-size="9.2" fill="#475569">1.0</text>
+  <line x1="446.7" y1="62" x2="446.7" y2="436" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="240" y="79.9" text-anchor="end" font-size="9.2" font-weight="600" fill="#0f172a">ZeroR = always No (reference)</text>
+  <rect x="248" y="65.5" width="476.8" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="728.8" y="71.6" font-size="7.6" fill="#475569">0.800</text>
+  <rect x="248" y="73.6" width="1.2" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <rect x="248" y="81.7" width="1.2" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="240" y="108.7" text-anchor="end" font-size="9.2" font-weight="600" fill="#0f172a">Always Yes (reference)</text>
+  <rect x="248" y="94.2" width="119.2" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="371.2" y="100.3" font-size="7.6" fill="#475569">0.200</text>
+  <rect x="248" y="102.3" width="596.0" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="848.0" y="108.4" font-size="7.6" fill="#475569">1.000</text>
+  <rect x="248" y="110.4" width="198.7" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="450.7" y="116.5" font-size="7.6" fill="#475569">0.333</text>
+  <line x1="16" y1="119.5" x2="860" y2="119.5" stroke="#cbd5e1" stroke-dasharray="2,2"/>
+  <text x="240" y="137.4" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">Random Forest</text>
+  <rect x="248" y="123.0" width="476.8" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="728.8" y="129.1" font-size="7.6" fill="#475569">0.800</text>
+  <rect x="248" y="131.1" width="1.2" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <rect x="248" y="139.2" width="1.2" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="240" y="166.2" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">XGBoost</text>
+  <rect x="248" y="151.8" width="476.8" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="728.8" y="157.9" font-size="7.6" fill="#475569">0.800</text>
+  <rect x="248" y="159.9" width="1.2" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <rect x="248" y="168.0" width="1.2" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="240" y="195.0" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">LightGBM</text>
+  <rect x="248" y="180.5" width="476.8" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="728.8" y="186.6" font-size="7.6" fill="#475569">0.800</text>
+  <rect x="248" y="188.6" width="1.2" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <rect x="248" y="196.7" width="1.2" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <line x1="16" y1="205.8" x2="860" y2="205.8" stroke="#cbd5e1" stroke-dasharray="2,2"/>
+  <text x="240" y="223.7" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">J48 (Cost-Sens 4:1 + Nested CV Tuned)</text>
+  <rect x="248" y="209.3" width="334.0" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="586.0" y="215.4" font-size="7.6" fill="#475569">0.560</text>
+  <rect x="248" y="217.4" width="229.3" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="481.3" y="223.5" font-size="7.6" fill="#475569">0.385</text>
+  <rect x="248" y="225.5" width="154.3" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="406.3" y="231.6" font-size="7.6" fill="#475569">0.259</text>
+  <text x="240" y="252.5" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">Random Forest (Cost-Sens 4:1 + Tuned)</text>
+  <rect x="248" y="238.1" width="299.6" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="551.6" y="244.2" font-size="7.6" fill="#475569">0.503</text>
+  <rect x="248" y="246.2" width="298.0" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="550.0" y="252.3" font-size="7.6" fill="#475569">0.500</text>
+  <rect x="248" y="254.3" width="170.8" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="422.8" y="260.4" font-size="7.6" fill="#475569">0.287</text>
+  <text x="240" y="281.3" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">Logistic Regression (Cost-Sens 4:1)</text>
+  <rect x="248" y="266.8" width="305.7" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="557.7" y="272.9" font-size="7.6" fill="#475569">0.513</text>
+  <rect x="248" y="274.9" width="283.6" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="535.6" y="281.0" font-size="7.6" fill="#475569">0.476</text>
+  <rect x="248" y="283.0" width="167.5" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="419.5" y="289.2" font-size="7.6" fill="#475569">0.281</text>
+  <text x="240" y="310.0" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">XGBoost (scale_pos_weight=4.0)</text>
+  <rect x="248" y="295.6" width="356.1" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="608.1" y="301.7" font-size="7.6" fill="#475569">0.597</text>
+  <rect x="248" y="303.7" width="205.1" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="457.1" y="309.8" font-size="7.6" fill="#475569">0.344</text>
+  <rect x="248" y="311.8" width="151.9" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="403.9" y="317.9" font-size="7.6" fill="#475569">0.255</text>
+  <text x="240" y="338.8" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">LightGBM (is_unbalance=true)</text>
+  <rect x="248" y="324.4" width="373.8" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="625.8" y="330.5" font-size="7.6" fill="#475569">0.627</text>
+  <rect x="248" y="332.5" width="168.6" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="420.6" y="338.6" font-size="7.6" fill="#475569">0.283</text>
+  <rect x="248" y="340.6" width="138.7" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="390.7" y="346.7" font-size="7.6" fill="#475569">0.233</text>
+  <text x="240" y="367.6" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">ClassBalancer + Random Forest</text>
+  <rect x="248" y="353.1" width="382.0" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="634.0" y="359.2" font-size="7.6" fill="#475569">0.641</text>
+  <rect x="248" y="361.2" width="169.2" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="421.2" y="367.4" font-size="7.6" fill="#475569">0.284</text>
+  <rect x="248" y="369.4" width="143.0" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="395.0" y="375.5" font-size="7.6" fill="#475569">0.240</text>
+  <text x="240" y="396.3" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">K-Means (k=4) + Cost-Sens RF</text>
+  <rect x="248" y="381.9" width="300.9" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="552.9" y="388.0" font-size="7.6" fill="#475569">0.505</text>
+  <rect x="248" y="390.0" width="300.5" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="552.5" y="396.1" font-size="7.6" fill="#475569">0.504</text>
+  <rect x="248" y="398.1" width="172.4" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="424.4" y="404.2" font-size="7.6" fill="#475569">0.289</text>
+  <text x="240" y="425.1" text-anchor="end" font-size="9.2" font-weight="400" fill="#0f172a">Voting Ensemble (Cost-Sens RF+LR+NB)</text>
+  <rect x="248" y="410.7" width="302.4" height="6.9" fill="#2563eb" rx="1.5" opacity="0.9"/>
+  <text x="554.4" y="416.8" font-size="7.6" fill="#475569">0.507</text>
+  <rect x="248" y="418.8" width="290.8" height="6.9" fill="#0d9488" rx="1.5" opacity="0.9"/>
+  <text x="542.8" y="424.9" font-size="7.6" fill="#475569">0.488</text>
+  <rect x="248" y="426.9" width="169.2" height="6.9" fill="#d97706" rx="1.5" opacity="0.9"/>
+  <text x="421.2" y="433.0" font-size="7.6" fill="#475569">0.284</text>
+  <text x="546.0" y="476" text-anchor="middle" font-size="9.8" fill="#475569">Score (0.0 – 1.0). Cost-sensitive &amp; resampling models raise Recall from 0% to 28–50%, yet no model beats Always Yes F1 = 0.333.</text>
+</svg>
