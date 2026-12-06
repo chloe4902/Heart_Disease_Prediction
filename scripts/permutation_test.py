@@ -11,14 +11,15 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 DATA_PATH = Path("data/raw/heart_disease.csv")
-OUTPUT_DIR = Path("results/baseline")
+OUTPUT_DIR = Path("results/audit")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 TARGET = "Heart Disease Status"
 RANDOM_STATE = 42
 N_PERMUTATIONS = 30
 
-df = pd.read_csv(DATA_PATH)
+# Preserve literal "None" in Alcohol Consumption as a valid non-drinker category
+df = pd.read_csv(DATA_PATH, keep_default_na=False, na_values=[""])
 
 X = df.drop(columns=[TARGET])
 y = (df[TARGET] == "Yes").astype(int).to_numpy()

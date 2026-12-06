@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 455" width="880" height="455" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="880" height="455" fill="#ffffff" rx="4"/>
+  <text x="440.0" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Holdout Test Confusion Matrices (Seed 42, N = 2,000: 1,600 No / 400 Yes)</text>
+  <rect x="22" y="44" width="266" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+  <text x="155.0" y="63" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e3a8a">ZeroR &amp; Step 2 Baselines (All No)</text>
+  <text x="132.0" y="82" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: No</text>
+  <text x="220.0" y="82" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: Yes</text>
+  <text x="80" y="115.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: No</text>
+  <text x="80" y="163.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: Yes</text>
+  <rect x="88" y="88" width="88" height="48" fill="rgb(70,172,164)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="132.0" y="109" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">1600</text>
+  <text x="132.0" y="124" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">TN (100.0%)</text>
+  <rect x="176" y="88" width="88" height="48" fill="rgb(241,245,249)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="220.0" y="109" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">0</text>
+  <text x="220.0" y="124" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FP (0.0%)</text>
+  <rect x="88" y="136" width="88" height="48" fill="rgb(225,95,97)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="132.0" y="157" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">400</text>
+  <text x="132.0" y="172" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">FN (100.0%)</text>
+  <rect x="176" y="136" width="88" height="48" fill="rgb(241,245,249)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="220.0" y="157" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">0</text>
+  <text x="220.0" y="172" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TP (0.0%)</text>
+  <text x="155.0" y="218" text-anchor="middle" font-size="8.7" fill="#475569">Acc 0.800 | Rec 0.000 | F1 0.000 | AUC 0.500</text>
+  <rect x="308" y="44" width="266" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+  <text x="441.0" y="63" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e3a8a">Always Yes (Trivial Reference)</text>
+  <text x="418.0" y="82" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: No</text>
+  <text x="506.0" y="82" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: Yes</text>
+  <text x="366" y="115.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: No</text>
+  <text x="366" y="163.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: Yes</text>
+  <rect x="374" y="88" width="88" height="48" fill="rgb(241,245,249)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="418.0" y="109" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">0</text>
+  <text x="418.0" y="124" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TN (0.0%)</text>
+  <rect x="462" y="88" width="88" height="48" fill="rgb(225,95,97)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="506.0" y="109" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">1600</text>
+  <text x="506.0" y="124" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">FP (100.0%)</text>
+  <rect x="374" y="136" width="88" height="48" fill="rgb(241,245,249)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="418.0" y="157" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">0</text>
+  <text x="418.0" y="172" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FN (0.0%)</text>
+  <rect x="462" y="136" width="88" height="48" fill="rgb(70,172,164)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="506.0" y="157" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">400</text>
+  <text x="506.0" y="172" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">TP (100.0%)</text>
+  <text x="441.0" y="218" text-anchor="middle" font-size="8.7" fill="#475569">Acc 0.200 | Rec 1.000 | F1 0.333 | AUC 0.500</text>
+  <rect x="594" y="44" width="266" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+  <text x="727.0" y="63" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e3a8a">Random Forest (Cost-Sens 4:1 + Tuned)</text>
+  <text x="704.0" y="82" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: No</text>
+  <text x="792.0" y="82" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: Yes</text>
+  <text x="652" y="115.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: No</text>
+  <text x="652" y="163.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: Yes</text>
+  <rect x="660" y="88" width="88" height="48" fill="rgb(158,209,208)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="704.0" y="109" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">773</text>
+  <text x="704.0" y="124" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TN (48.3%)</text>
+  <rect x="748" y="88" width="88" height="48" fill="rgb(233,167,170)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="792.0" y="109" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">827</text>
+  <text x="792.0" y="124" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FP (51.7%)</text>
+  <rect x="660" y="136" width="88" height="48" fill="rgb(233,169,172)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="704.0" y="157" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">202</text>
+  <text x="704.0" y="172" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FN (50.5%)</text>
+  <rect x="748" y="136" width="88" height="48" fill="rgb(156,208,207)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="792.0" y="157" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">198</text>
+  <text x="792.0" y="172" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TP (49.5%)</text>
+  <text x="727.0" y="218" text-anchor="middle" font-size="8.7" fill="#475569">Acc 0.485 | Rec 0.495 | F1 0.278 | AUC 0.489</text>
+  <rect x="22" y="254" width="266" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+  <text x="155.0" y="273" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e3a8a">XGBoost (scale_pos_weight=4.0)</text>
+  <text x="132.0" y="292" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: No</text>
+  <text x="220.0" y="292" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: Yes</text>
+  <text x="80" y="325.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: No</text>
+  <text x="80" y="373.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: Yes</text>
+  <rect x="88" y="298" width="88" height="48" fill="rgb(133,199,195)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="132.0" y="319" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">1008</text>
+  <text x="132.0" y="334" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">TN (63.0%)</text>
+  <rect x="176" y="298" width="88" height="48" fill="rgb(235,189,192)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="220.0" y="319" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">592</text>
+  <text x="220.0" y="334" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FP (37.0%)</text>
+  <rect x="88" y="346" width="88" height="48" fill="rgb(231,147,149)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="132.0" y="367" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">262</text>
+  <text x="132.0" y="382" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">FN (65.5%)</text>
+  <rect x="176" y="346" width="88" height="48" fill="rgb(182,219,219)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="220.0" y="367" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">138</text>
+  <text x="220.0" y="382" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TP (34.5%)</text>
+  <text x="155.0" y="428" text-anchor="middle" font-size="8.7" fill="#475569">Acc 0.573 | Rec 0.345 | F1 0.244 | AUC 0.483</text>
+  <rect x="308" y="254" width="266" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+  <text x="441.0" y="273" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e3a8a">LightGBM (is_unbalance=true)</text>
+  <text x="418.0" y="292" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: No</text>
+  <text x="506.0" y="292" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: Yes</text>
+  <text x="366" y="325.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: No</text>
+  <text x="366" y="373.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: Yes</text>
+  <rect x="374" y="298" width="88" height="48" fill="rgb(123,195,190)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="418.0" y="319" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">1097</text>
+  <text x="418.0" y="334" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">TN (68.6%)</text>
+  <rect x="462" y="298" width="88" height="48" fill="rgb(236,198,201)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="506.0" y="319" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">503</text>
+  <text x="506.0" y="334" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FP (31.4%)</text>
+  <rect x="374" y="346" width="88" height="48" fill="rgb(230,141,143)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="418.0" y="367" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">277</text>
+  <text x="418.0" y="382" text-anchor="middle" font-size="8.4" fill="#ffffff" opacity="0.92">FN (69.2%)</text>
+  <rect x="462" y="346" width="88" height="48" fill="rgb(188,222,222)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="506.0" y="367" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">123</text>
+  <text x="506.0" y="382" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TP (30.8%)</text>
+  <text x="441.0" y="428" text-anchor="middle" font-size="8.7" fill="#475569">Acc 0.610 | Rec 0.307 | F1 0.240 | AUC 0.491</text>
+  <rect x="594" y="254" width="266" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+  <text x="727.0" y="273" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1e3a8a">K-Means (k=4) + Cost-Sens RF</text>
+  <text x="704.0" y="292" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: No</text>
+  <text x="792.0" y="292" text-anchor="middle" font-size="8.8" font-weight="600" fill="#475569">Pred: Yes</text>
+  <text x="652" y="325.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: No</text>
+  <text x="652" y="373.0" text-anchor="end" font-size="8.8" font-weight="600" fill="#475569">Act: Yes</text>
+  <rect x="660" y="298" width="88" height="48" fill="rgb(163,212,210)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="704.0" y="319" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">722</text>
+  <text x="704.0" y="334" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TN (45.1%)</text>
+  <rect x="748" y="298" width="88" height="48" fill="rgb(232,163,165)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="792.0" y="319" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">878</text>
+  <text x="792.0" y="334" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FP (54.9%)</text>
+  <rect x="660" y="346" width="88" height="48" fill="rgb(233,174,177)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="704.0" y="367" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">189</text>
+  <text x="704.0" y="382" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">FN (47.2%)</text>
+  <rect x="748" y="346" width="88" height="48" fill="rgb(150,206,204)" stroke="#ffffff" stroke-width="1.5" rx="3"/>
+  <text x="792.0" y="367" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">211</text>
+  <text x="792.0" y="382" text-anchor="middle" font-size="8.4" fill="#0f172a" opacity="0.92">TP (52.8%)</text>
+  <text x="727.0" y="428" text-anchor="middle" font-size="8.7" fill="#475569">Acc 0.467 | Rec 0.527 | F1 0.283 | AUC 0.489</text>
+</svg>
