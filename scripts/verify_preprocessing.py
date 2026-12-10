@@ -1,18 +1,28 @@
 """
 Python mirror of the Java preprocessing checks (DataPreparation + DataAnalysis).
 Purpose: independent cross-check of the Java pipeline's logic and expected numbers.
-Run: python3 scripts/verify_preprocessing.py
+Run: python3 scripts/verify_preprocessing.py [optional_relative_or_absolute_csv_path]
 """
+import sys
+from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy.stats import ks_2samp
 from sklearn.model_selection import train_test_split
 
+ROOT = Path(__file__).resolve().parents[1]
 SEED, TARGET = 42, "Heart Disease Status"
+DATA_PATH = (
+    Path(sys.argv[1]).expanduser().resolve()
+    if len(sys.argv) > 1
+    else (ROOT / "data" / "raw" / "heart_disease.csv")
+)
+if not DATA_PATH.is_file():
+    raise FileNotFoundError(f"Input CSV file not found: {DATA_PATH}")
 
 # Preserve literal "None" in Alcohol Consumption as a valid non-drinker category
 # (only truly blank CSV cells "" are missing, matching Java DataPreparation).
-df = pd.read_csv("data/raw/heart_disease.csv", keep_default_na=False, na_values=[""])
+df = pd.read_csv(DATA_PATH, keep_default_na=False, na_values=[""])
 
 print("== Duplicate rows:", int(df.duplicated().sum()))
 print("== Alcohol Consumption missing:", int(df["Alcohol Consumption"].isna().sum()),

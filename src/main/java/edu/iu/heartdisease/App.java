@@ -12,6 +12,7 @@ import weka.core.Instances;
 import weka.core.Version;
 import weka.core.converters.ConverterUtils.DataSource;
 
+import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
@@ -31,38 +32,66 @@ public class App {
     // per model, one entry per seed: {CV acc, CV precision, CV recall, CV F1, CV AUC, CV MCC, test AUC, test F1}
     private static final String[] METRICS = {"CV_Accuracy", "CV_Precision", "CV_Recall", "CV_F1", "CV_AUC", "CV_MCC", "Test_AUC", "Test_F1"};
 
+    private static Path resolveUserPath(String raw) {
+        String cleaned = raw.trim();
+        if ((cleaned.startsWith("\"") && cleaned.endsWith("\""))
+                || (cleaned.startsWith("'") && cleaned.endsWith("'"))) {
+            cleaned = cleaned.substring(1, cleaned.length() - 1).trim();
+        }
+        if (cleaned.startsWith("~/") || cleaned.startsWith("~\\")) {
+            cleaned = System.getProperty("user.home") + cleaned.substring(1);
+        }
+        return Paths.get(cleaned).toAbsolutePath().normalize();
+    }
+
     public static void main(String[] args) throws Exception {
         Locale.setDefault(Locale.ROOT);
-        Path rawCsv = Paths.get(args.length > 0 ? args[0] : Paths.get("data", "raw", "heart_disease.csv").toString())
-                .toAbsolutePath().normalize();
-        String[] seedArgs = (args.length > 1 ? args[1] : "42").split(",");
+        Path rawCsv = resolveUserPath(args.length > 0 && !args[0].isBlank()
+                ? args[0]
+                : Paths.get("data", "raw", "heart_disease.csv").toString());
+        if (!Files.isRegularFile(rawCsv)) {
+            throw new IllegalArgumentException(
+                    "Input CSV file not found: " + rawCsv
+                    + "\nPass a valid relative or absolute CSV path as the 1st argument.");
+        }
+
+        String[] seedArgs = (args.length > 1 && !args[1].isBlank() ? args[1] : "42").split(",");
         long[] seeds = new long[seedArgs.length];
         for (int i = 0; i < seeds.length; i++) seeds[i] = Long.parseLong(seedArgs[i].trim());
 
-        modelFilter = args.length > 2 ? args[2].toLowerCase().split(",") : new String[0];
+        String filterArg = args.length > 2 ? args[2].trim().toLowerCase(Locale.ROOT) : "";
+        modelFilter = (filterArg.isEmpty() || filterArg.equals("all") || filterArg.equals("*"))
+                ? new String[0]
+                : filterArg.split(",");
+
+        Path baseDir = (args.length > 3 && !args[3].isBlank())
+                ? resolveUserPath(args[3])
+                : Paths.get("").toAbsolutePath().normalize();
+
         System.out.println("==========================================================");
         System.out.println(" Heart Disease Prediction | Weka " + Version.VERSION + " | Java " + System.getProperty("java.version"));
         System.out.println(" Core Models: J48, RandomForest, Logistic, NaiveBayes, XGBoost, LightGBM");
         System.out.println(" Input CSV  : " + rawCsv);
+        System.out.println(" Output Base: " + baseDir);
         System.out.println("==========================================================");
 
         Map<String, List<double[]>> aggregate = new LinkedHashMap<>();
         for (int i = 0; i < seeds.length; i++) {
-            runSeed(rawCsv, seeds[i], i == 0, aggregate);
+            runSeed(rawCsv, baseDir, seeds[i], i == 0, aggregate);
         }
 
         if (seeds.length > 1) {
-            writeAggregate(aggregate, Paths.get("results", "java", "summary_across_seeds.csv"));
+            writeAggregate(aggregate, baseDir.resolve(Paths.get("results", "java", "summary_across_seeds.csv")));
         }
         System.out.println("\nAll done.");
     }
 
-    private static void runSeed(Path rawCsv, long seed, boolean exportTopLevelBinaries,
+    private static void runSeed(Path rawCsv, Path baseDir, long seed, boolean exportTopLevelBinaries,
                                 Map<String, List<double[]>> aggregate) throws Exception {
-        Path processed = Paths.get("data", "processed", "seed_" + seed);
-        Path out = Paths.get("results", "java", "seed_" + seed);
-        Path modelDir = Paths.get("saved_models", "seed_" + seed);
-        Path topModelDir = exportTopLevelBinaries ? Paths.get("saved_models") : null;
+        Path processed = baseDir.resolve(Paths.get("data", "processed", "seed_" + seed));
+        Path out = baseDir.resolve(Paths.get("results", "java", "seed_" + seed));
+        Path modelDir = baseDir.resolve(Paths.get("saved_models", "seed_" + seed));
+        Path topModelDir = exportTopLevelBinaries ? baseDir.resolve("saved_models") : null;
         System.out.println("\n\n################ SEED " + seed + " ################");
 
         // === STEP 1: PRE-PROCESSING ===
