@@ -1,4 +1,5 @@
-﻿import numpy as np
+﻿import sys
+import numpy as np
 import pandas as pd
 
 from pathlib import Path
@@ -10,8 +11,20 @@ from sklearn.model_selection import StratifiedKFold, cross_val_predict
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-DATA_PATH = Path("data/raw/heart_disease.csv")
-OUTPUT_DIR = Path("results/audit")
+ROOT = Path(__file__).resolve().parents[1]
+DATA_PATH = (
+    Path(sys.argv[1]).expanduser().resolve()
+    if len(sys.argv) > 1
+    else (ROOT / "data" / "raw" / "heart_disease.csv")
+)
+if not DATA_PATH.is_file():
+    raise FileNotFoundError(f"Input CSV file not found: {DATA_PATH}")
+
+OUTPUT_DIR = (
+    Path(sys.argv[2]).expanduser().resolve()
+    if len(sys.argv) > 2
+    else (ROOT / "results" / "audit")
+)
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 TARGET = "Heart Disease Status"
